@@ -40,7 +40,7 @@ FEEDS = [
     "https://9marcas.org/feed/",
     "https://semperreformandaperu.org/feed/",
     "https://evangelio.blog/feed/",
-    "https://www.evangelioverdadero.com/feed/"
+    "https://www.evangelioverdadero.com/feed/",
     "https://josuebarrios.com/feed/"
 ]
 
